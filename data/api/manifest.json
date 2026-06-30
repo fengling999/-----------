@@ -1,0 +1,16 @@
+{
+  "version": "2026.06.30",
+  "name": "三国演义命运档案馆 Open API",
+  "license": "CC-BY-4.0 · 署名「三国演义命运档案馆」",
+  "baseUrl": "./data/api/",
+  "endpoints": [
+    { "method": "GET", "path": "characters.json", "description": "人物索引（id, name, faction, years）" },
+    { "method": "GET", "path": "battles.json", "description": "战役索引（id, name, year, place, summary）" },
+    { "method": "GET", "path": "timeline.json", "description": "时间线事件（year, title, body）" },
+    { "method": "GET", "path": "../rag-index.json", "description": "RAG 史料对照索引" }
+  ],
+  "tiers": {
+    "free": "只读 JSON，非商业研究/教育用途",
+    "commercial": "博物馆、景区、学校 B 端数字展授权"
+  }
+}
