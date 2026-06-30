@@ -1,0 +1,14 @@
+# Local/system files
+.DS_Store
+Thumbs.db
+
+# Development dependencies
+node_modules/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.log
+*_backup*/
+_tmp*/
+_verify*/

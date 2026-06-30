@@ -1,0 +1,22 @@
+/* 零 CDN：系统字体栈（离线 file:// 可用） */
+:root {
+    --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+    --font-serif: "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "SimSun", Georgia, "Times New Roman", serif;
+    --font-archive-display: "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", Georgia, serif;
+    --font-archive-prose: "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "PingFang SC", serif;
+    --font-archive-ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", var(--font-sans);
+    --archive-prose-size: clamp(15px, 1.05vw, 17px);
+    --archive-prose-lh: 1.88;
+    --archive-prose-measure: 42em;
+}
+
+body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+.heading-serif {
+    font-family: var(--font-serif);
+}
