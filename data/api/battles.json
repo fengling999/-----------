@@ -1,0 +1,8 @@
+[
+  {"id":"chibi","name":"赤壁之战","nameEn":"Battle of Red Cliffs","year":"208","place":"赤壁","factions":["吴","蜀","魏"],"summary":"孙刘联军火攻曹军，三国鼎立格局确立。"},
+  {"id":"guandu","name":"官渡之战","nameEn":"Battle of Guandu","year":"200","place":"官渡","factions":["魏","群雄"],"summary":"曹操奇袭乌巢，以少胜多，北方格局奠定。"},
+  {"id":"hulao","name":"虎牢关之战","nameEn":"Battle of Hulao Pass","year":"191","place":"虎牢关","factions":["群雄","蜀"],"summary":"三英战吕布，勇力与命运交汇。"},
+  {"id":"yiling","name":"夷陵之战","nameEn":"Battle of Yiling","year":"222","place":"夷陵","factions":["吴","蜀"],"summary":"陆逊火烧连营，刘备大败。"},
+  {"id":"changban","name":"长坂坡之战","nameEn":"Battle of Changban","year":"208","place":"长坂坡","factions":["蜀","魏"],"summary":"赵云单骑救主，七进七出。"},
+  {"id":"hefei","name":"合肥之战","nameEn":"Battle of Hefei","year":"215","place":"合肥","factions":["魏","吴"],"summary":"张辽八百破孙权十万。"}
+]

@@ -1,0 +1,12 @@
+[
+  {"id":"zhugeliang","name":"诸葛亮","nameEn":"Zhuge Liang","faction":"蜀","years":"181—234"},
+  {"id":"liubei","name":"刘备","nameEn":"Liu Bei","faction":"蜀","years":"161—223"},
+  {"id":"guanyu","name":"关羽","nameEn":"Guan Yu","faction":"蜀","years":"？—219"},
+  {"id":"caocao","name":"曹操","nameEn":"Cao Cao","faction":"魏","years":"155—220"},
+  {"id":"zhouyu","name":"周瑜","nameEn":"Zhou Yu","faction":"吴","years":"175—210"},
+  {"id":"simayi","name":"司马懿","nameEn":"Sima Yi","faction":"魏","years":"179—251"},
+  {"id":"lubu","name":"吕布","nameEn":"Lu Bu","faction":"群雄","years":"？—199"},
+  {"id":"zhangliao","name":"张辽","nameEn":"Zhang Liao","faction":"魏","years":"169—222"},
+  {"id":"luxun","name":"陆逊","nameEn":"Lu Xun","faction":"吴","years":"183—245"},
+  {"id":"zhaoyun","name":"赵云","nameEn":"Zhao Yun","faction":"蜀","years":"？—229"}
+]

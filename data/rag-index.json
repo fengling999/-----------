@@ -1,0 +1,132 @@
+{
+  "version": "2026.06.30",
+  "sources": {
+    "sanguozhi": { "label": "《三国志》", "tag": "history", "confidence": "high", "era": "西晋·陈寿" },
+    "peisong": { "label": "裴松之注", "tag": "academic", "confidence": "high", "era": "南朝宋" },
+    "houshushu": { "label": "《后汉书》", "tag": "history", "confidence": "high", "era": "南朝宋·范晔" },
+    "zizhi": { "label": "《资治通鉴·三国卷》", "tag": "history", "confidence": "high", "era": "北宋·司马光" },
+    "romance": { "label": "《三国演义》毛评本", "tag": "novel", "confidence": "medium", "era": "元末明初·罗贯中" }
+  },
+  "entries": [
+    {
+      "id": "chibi-fire",
+      "topic": "赤壁之战火攻",
+      "keywords": ["赤壁", "火攻", "周瑜", "诸葛亮", "东风", "曹操"],
+      "novel": "诸葛亮七星坛借东风，周瑜火攻曹军连环船",
+      "history": "《三国志·周瑜传》载周瑜部将黄盖诈降火攻；《资治通鉴》记曹军疫疾、水军不济。东风或属自然天候，非诸葛亮祈风。",
+      "sources": ["sanguozhi", "zizhi", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·吴书·周瑜传》；《资治通鉴》卷六十五"
+    },
+    {
+      "id": "guanyu-jingzhou",
+      "topic": "关羽失荆州",
+      "keywords": ["关羽", "荆州", "吕蒙", "麦城", "孙权"],
+      "novel": "关羽大意失荆州，败走麦城被俘遇害",
+      "history": "建安二十四年关羽北伐襄樊，孙权遣吕蒙袭荆州，羽败走麦城。正史无「大意」评语，有战略孤立与两面作战因素。",
+      "sources": ["sanguozhi", "houshushu", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·蜀书·关羽传》"
+    },
+    {
+      "id": "zhuge-north",
+      "topic": "诸葛亮北伐",
+      "keywords": ["诸葛亮", "北伐", "祁山", "五丈原", "司马懿"],
+      "novel": "六出祁山，鞠躬尽瘁死而后已",
+      "history": "《三国志》记五次北伐（非六次），卒于建兴十二年五丈原。司马懿坚壁不战，以消耗蜀汉国力。",
+      "sources": ["sanguozhi", "peisong", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·蜀书·诸葛亮传》"
+    },
+    {
+      "id": "caocao-quote",
+      "topic": "宁教我负天下人",
+      "keywords": ["曹操", "吕伯奢", "奸雄", "名言"],
+      "novel": "杀吕伯奢后曰「宁教我负天下人，休教天下人负我」",
+      "history": "此语出自《三国演义》演绎。正史《三国志》记曹操多疑善断，无此原句，裴注引《世语》有异文。",
+      "sources": ["sanguozhi", "peisong", "romance"],
+      "confidence": "high",
+      "citation": "裴松之注《三国志》；《三国演义》第四回"
+    },
+    {
+      "id": "three-visits",
+      "topic": "三顾茅庐",
+      "keywords": ["刘备", "诸葛亮", "隆中对", "三顾"],
+      "novel": "三次亲访，终得卧龙出山",
+      "history": "《三国志·诸葛亮传》载先主遂见亮，凡三往乃见。次数有据，细节经演义铺陈。",
+      "sources": ["sanguozhi", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·蜀书·诸葛亮传》"
+    },
+    {
+      "id": "empty-city",
+      "topic": "空城计",
+      "keywords": ["诸葛亮", "司马懿", "空城", "西城"],
+      "novel": "诸葛亮城上抚琴，司马懿疑有伏兵退走",
+      "history": "正史无载。裴注及《三国志》诸葛亮与司马懿对峙记录中无此事件，属小说虚构。",
+      "sources": ["sanguozhi", "romance"],
+      "confidence": "high",
+      "citation": "学术共识：演义第九十五回情节"
+    },
+    {
+      "id": "zhouyu-death",
+      "topic": "周瑜之死",
+      "keywords": ["周瑜", "诸葛亮", "既生瑜何生亮", "巴丘"],
+      "novel": "三气周瑜，周瑜临终慨叹",
+      "history": "《三国志》载周瑜还江陵道病卒，年三十六。与诸葛亮无直接因果，「既生瑜」不见正史。",
+      "sources": ["sanguozhi", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·吴书·周瑜传》"
+    },
+    {
+      "id": "guandu",
+      "topic": "官渡之战",
+      "keywords": ["官渡", "曹操", "袁绍", "乌巢", "许攸"],
+      "novel": "曹操奇袭乌巢，以少胜多破袁绍",
+      "history": "建安五年官渡之战，曹操焚袁绍粮草于乌巢，袁绍军溃。裴注、通鉴记载与演义大旨相合。",
+      "sources": ["sanguozhi", "zizhi", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·魏书·武帝纪》；《资治通鉴》卷六十三"
+    },
+    {
+      "id": "yiling",
+      "topic": "夷陵之战",
+      "keywords": ["夷陵", "刘备", "陆逊", "火烧连营", "孙权"],
+      "novel": "陆逊火烧连营七百里，刘备大败",
+      "history": "章武二年刘备东征孙权，陆逊拒守后火攻连营，先主败退白帝城。规模「七百里」为演义夸张。",
+      "sources": ["sanguozhi", "zizhi", "romance"],
+      "confidence": "high",
+      "citation": "《三国志·吴书·陆逊传》"
+    },
+    {
+      "id": "diaochan",
+      "topic": "貂蝉与连环计",
+      "keywords": ["貂蝉", "吕布", "董卓", "王允", "连环计"],
+      "novel": "王允献貂蝉，吕布为女杀董卓",
+      "history": "貂蝉为小说虚构人物。杀董卓主谋为王允，吕布参与诛卓有史载，无貂蝉角色。",
+      "sources": ["sanguozhi", "houshushu", "romance"],
+      "confidence": "high",
+      "citation": "《后汉书·董卓传》；《三国志·吕布传》"
+    },
+    {
+      "id": "longzhong",
+      "topic": "隆中对",
+      "keywords": ["隆中对", "诸葛亮", "三分", "荆州", "益州"],
+      "novel": "未出茅庐便知天下三分",
+      "history": "《三国志》载亮为备陈霸王之业，策指荆益。三分战略思想核心有据，辞章经后世整理。",
+      "sources": ["sanguozhi", "peisong"],
+      "confidence": "high",
+      "citation": "《三国志·蜀书·诸葛亮传》"
+    },
+    {
+      "id": "simayi-gaoping",
+      "topic": "高平陵之变",
+      "keywords": ["司马懿", "曹爽", "高平陵", "正始", "司马氏"],
+      "novel": "司马懿诈病麻痹曹爽后发动政变",
+      "history": "正始十年司马懿发动高平陵之变，诛曹爽，独揽魏国军政。诈病有史载，细节经演义铺陈。",
+      "sources": ["sanguozhi", "zizhi"],
+      "confidence": "high",
+      "citation": "《三国志·魏书·宣帝纪》；《资治通鉴》卷七十四"
+    }
+  ]
+}

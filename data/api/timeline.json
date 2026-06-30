@@ -1,0 +1,9 @@
+[
+  {"id":"huangjin","year":"184","title":"黄巾起义","titleEn":"Yellow Turban Rebellion","faction":"群雄"},
+  {"id":"guandu","year":"200","title":"官渡之战","titleEn":"Battle of Guandu","faction":"魏"},
+  {"id":"chibi","year":"208","title":"赤壁之战","titleEn":"Battle of Red Cliffs","faction":"吴"},
+  {"id":"guanyu_death","year":"219","title":"关羽败走麦城","titleEn":"Guan Yu's Defeat at Maicheng","faction":"蜀"},
+  {"id":"yiling","year":"222","title":"夷陵之战","titleEn":"Battle of Yiling","faction":"吴"},
+  {"id":"wuzhang","year":"234","title":"五丈原","titleEn":"Death at Wuzhang Plains","faction":"蜀"},
+  {"id":"jinunify","year":"280","title":"西晋统一","titleEn":"Jin Unification","faction":"群雄"}
+]
