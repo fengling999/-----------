@@ -2,7 +2,7 @@
   "name": "三国演义：命运档案馆",
   "short_name": "命运档案馆",
   "description": "55位命运档案 · 12场战役影像 · 演义正史对照的数字史诗档案馆",
-  "start_url": "./index.html",
+  "start_url": "./三国.html",
   "display": "standalone",
   "background_color": "#0A0A0A",
   "theme_color": "#0A0A0A",
